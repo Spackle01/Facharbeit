@@ -1,0 +1,13 @@
+Geraet: cuda
+GPU: NVIDIA GeForce RTX 4070
+Modell: U-Net
+Ziffer: 8
+Epochen: 200
+Batch: 128
+Lernrate: 0.0002
+T: 1000
+Beta: 0.0001-0.02
+Speicher-Intervall: 5 Epochen
+Schritte: 93800
+Dauer: 2063.5s
+Loss-Mittelwert letzte 10 Epochen: 0.022081

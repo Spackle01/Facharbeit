@@ -1,0 +1,53 @@
+DATENSATZ-PRUEFUNG MNIST
+Stand: 02.12.2026
+
+ERGEBNIS
+
+Der Datensatz ist richtig.
+Es sind handgeschriebene Ziffern von 0 bis 9.
+Keine Buchstaben und keine anderen Bilder.
+
+GEPRUEFTE WERTE
+
+Trainingsbilder: 60.000
+Testbilder: 10.000
+Bildgroesse: 28 mal 28 Pixel
+Pixelwerte: 0 bis 255
+Klassen: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+
+Die ersten 100 Bilder passen zu ihren Beschriftungen.
+
+DATEIPRUEFUNG
+
+Die Bilddatei hat einen gueltigen IDX-Kopf.
+Die Labeldatei hat einen gueltigen IDX-Kopf.
+Die Anzahl der Bilder und Labels stimmt ueberein.
+Jedes Bild hat genau 784 Pixel.
+
+BILD-UND-LABEL-PRUEFUNG
+
+Die IDX-Dateien speichern keine normalen JPGs.
+Jedes Bild besteht aus 784 Helligkeitszahlen.
+Die Labeldatei sagt, welche Ziffer gemeint ist.
+Zum Beispiel bedeutet die Zahl 8: Dies ist eine 8.
+
+WICHTIG
+
+Die alten schlechten Bilder waren kein falscher Datensatz.
+Das Modell war noch nicht gut genug trainiert.
+Ein kleiner Loss allein beweist keine gute Bilder.
+
+DATEIEN
+
+daten/MNIST/daten_pruefung.png
+20 echte Trainingsbilder mit ihren Beschriftungen.
+Zum Nachsehen, dass echte Ziffern geladen werden.
+
+daten/MNIST/MNIST/raw/README.txt
+Erklaert die IDX-Dateien mit einem einfachen Zahlenbeispiel.
+
+HAUPTTRAINING
+
+code/train.py laeuft mit 200 Epochen.
+Speicherung: jede 5. Epoche (Bild der 8) und der finale Stand (modell.pt).
+Ergebnisse: ergebnisse/haupttraining/

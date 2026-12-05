@@ -1,0 +1,42 @@
+START HIER
+
+Dieser Ordner enthält die Facharbeit über ein kleines KI-Modell für handgeschriebene Ziffern.
+Das Hauptmodell erzeugt die Ziffer 8.
+
+DIE VIER ORDNER
+
+facharbeit/
+Texte: Übersicht, To-do, Lerntagebuch, Plan, Mindmap.
+
+code/
+Die drei Programme: train.py, trefferquote.py, auswerten.py.
+Siehe code/README.txt.
+
+ergebnisse/
+Das Hauptmodell, die Trefferquote, die Graphen und die Kennzahlen.
+Siehe ergebnisse/README.txt.
+
+daten/
+Die MNIST-Daten (handgeschriebene Ziffern) zum Lernen.
+
+WO FANGE ICH AN?
+
+1. ergebnisse/auswertung/kennzahlen.txt lesen.
+2. Die drei Graphen in ergebnisse/auswertung/ ansehen.
+3. facharbeit/WAS_BISHER_GESCHEHEN.txt lesen.
+
+DAS HAUPTMODELL
+
+Gewichte: ergebnisse/haupttraining/modell.pt
+
+Training (dauert etwa 35 Minuten auf der RTX 4070):
+python code/train.py
+
+Trefferquote messen:
+python code/trefferquote.py
+
+Graphen und Kennzahlen erstellen:
+python code/auswerten.py
+
+Ein vorhandener Ergebnisordner wird nicht überschrieben.
+Die Reihenfolge: erst train.py, dann trefferquote.py, dann auswerten.py.

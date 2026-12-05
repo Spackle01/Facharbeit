@@ -1,0 +1,10 @@
+KENNZAHLEN HAUPTTRAINING (Ziffer 8)
+
+Epochen: 200
+Trainingsschritte: 93800
+Dauer: 2062 Sekunden
+Loss in Epoche 1: 0.2587
+Loss in letzter Epoche: 0.0223
+Trefferquote gesamt: 95.0 % (950 von 1000 Bildern)
+Trefferquote Ziffer 8: 96.0 %
+Pruefnetz auf echten Test-Ziffern: 98.67 %

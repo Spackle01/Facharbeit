@@ -1,0 +1,8 @@
+# RTX-4070-Version (getestet am 02.12.2026).
+# Installieren:
+# python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+# Für die Auswertung und die Graphen:
+matplotlib
+Pillow

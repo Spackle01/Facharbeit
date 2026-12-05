@@ -1,0 +1,6 @@
+Modell: ergebnisse/haupttraining/modell.pt
+Erzeugt: 100 Bilder pro Ziffer, insgesamt 1000
+Pruefnetz auf echten Test-Ziffern: 98.67 %
+Trefferquote gesamt: 95.0 %
+Trefferquote Ziffer 8: 96.0 %
+Hinweis: Das Pruefnetz erkennt auch unklare Bilder als Ziffer. Deshalb die Beispielbilder ansehen.
